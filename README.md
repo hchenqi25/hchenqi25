@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,cs,cpp,php,html,css,js,angular,ts,ruby,mysql,sqlite,aws,bash,linux,kali,arch,debian,ubuntu,git,github,vscode,visualstudio,vscodium,eclipse,idea,pycharm,webstorm,phpstorm,nodejs,figma,obsidian,mongo,bootstrap,npm,powershell,md&perline=9" />
+    <img src="https://skillicons.dev/icons?i=py,java,rust,cs,cpp,php,html,css,js,angular,ts,ruby,mysql,sqlite,aws,bash,linux,kali,arch,debian,ubuntu,git,github,vscode,visualstudio,vscodium,eclipse,idea,pycharm,webstorm,phpstorm,nodejs,figma,obsidian,mongo,bootstrap,npm,powershell,md&perline=9" />
   </a>
 </p>
 
